@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "image_cover": "https://i.ibb.co.com/m5G3vD17/Yeashir.png",
+    "author": "Mr. Yeashir Arafat",
+    "author_img": "https://i.ibb.co.com/BVZtYjgS/boy15.png",
+    "post_date": "Mar 15,2025",
+    "reading_time": "5 min read",
+    "title": "Planning and Strategy of Modern Business for Seeking Success",
+    "hashtags": [
+        "#StartupStrategy",
+        "#Entrepreneurship"
+    ]
+  },
+  {
+    "id": 2,
+    "image_cover": "https://i.ibb.co.com/8w3RQ4C/Efraj.jpg",
+    "author": "Sr. HR AH-Efarj",
+    "author_img": "https://i.ibb.co.com/Wv5rfDFj/boy14.png",
+    "post_date": "Jul 27,2025",
+    "reading_time": "8 min read",
+    "title": "A-Z Learning of Web Development: 5 Core Elements",
+    "hashtags": [
+        "#WebDev",
+        "#LearnToCode"
+    ]
+  },
+  {
+    "id": 3,
+    "image_cover": "https://i.ibb.co.com/7t7TWx1m/Walid.jpg",
+    "author": "Mr. Mahmudul Hasan",
+    "author_img": "https://i.ibb.co.com/8LfQ6pLs/boy13.png",
+    "post_date": "May 10,2025",
+    "reading_time": "4 min read",
+    "title": "The Essential Guide to a Successful Marriage",
+    "hashtags": [
+        "#RelationshipAdvice",
+        "#MarriageTips"
+    ]
+  },
+  {
+    "id": 4,
+    "image_cover": "https://i.ibb.co.com/4gVddJK4/Wafi.jpg",
+    "author": "CPA. Sadril Wafi",
+    "author_img": "https://i.ibb.co.com/7xFFrbdc/boy12.png",
+    "post_date": "Feb 25,2025",
+    "reading_time": "6 min read",
+    "title": "A Green Earth and Tree Planting Campaign for Future Generations",
+    "hashtags": [
+        "#GoGreen",
+        "#Environmentalism"
+    ]
+  },
+  {
+    "id": 5,
+    "image_cover": "https://i.ibb.co.com/NdBzkdFH/Shamim.jpg",
+    "author": "GA. Shamim Islam",
+    "author_img": "https://i.ibb.co.com/R4Pn9f9R/boy11.png",
+    "post_date": "Oct 02,2025",
+    "reading_time": "7 min read",
+    "title": "The Decline of Global Relations and Military Strategy The Footsteps of a Third World War",
+    "hashtags": [
+        "#Geopolitics",
+        "#GlobalSecurity"
+    ]
+  },
+  {
+    "id": 6,
+    "image_cover": "https://i.ibb.co.com/wNK7zT2G/Rakib.jpg",
+    "author": "IR. Rakibul Islam",
+    "author_img": "https://i.ibb.co.com/27r7yfzq/boy6.png",
+    "post_date": "Apr 08,2025",
+    "reading_time": "9 min read",
+    "title": "Essential Techniques for Deep Reading",
+    "hashtags": [
+        "#StudyTips",
+        "#FocusAndDiscipline"
+    ]
+  },
+  {
+    "id": 7,
+    "image_cover": "https://i.ibb.co.com/GfZ4brBd/Mahdee.jpg",
+    "author": "Nu. Mahdee Musatrin",
+    "author_img": "https://i.ibb.co.com/hxZRSRkR/boy7.png",
+    "post_date": "Jun 19,2025",
+    "reading_time": "5 min read",
+    "title": "Transform Your Health A Complete Guide to Smart and Healthy Eating",
+    "hashtags": [
+        "#HealthyFood",
+        "#RecipeIdeas"
+    ]
+  },
+  {
+    "id": 8,
+    "image_cover": "https://i.ibb.co.com/VYBrgDx4/Kaimur.jpg",
+    "author": "Prof. Kaimur Rahman",
+    "author_img": "https://i.ibb.co.com/fGML578P/boy8.png",
+    "post_date": "Jan 13,2025",
+    "reading_time": "4 min read",
+    "title": "Effective Study Hacks How to Build Vocabulary and Improve English Reading Comprehension",
+    "hashtags": [
+        "#EnglishLearning",
+        "#LanguageSkills"
+    ]
+  },
+  {
+    "id": 9,
+    "image_cover": "https://i.ibb.co.com/JRPkzbJ4/Labib.jpg",
+    "author": "Mr. Arij Ovi",
+    "author_img": "https://i.ibb.co.com/fd5r7SzK/boy9.png",
+    "post_date": "Aug 23,2025",
+    "reading_time": "10 min read",
+    "title": "Start Saving Today Your Step-by-Step Guide to Financial Freedom",
+    "hashtags": [
+      "#Finance",
+      "#Investment"
+    ]
+  },
+  {
+    "id": 10,
+    "image_cover": "https://i.ibb.co.com/gb9VQrXX/Kawsar.jpg",
+    "author": "Dr. Kawsar Ahmed",
+    "author_img": "https://i.ibb.co.com/6cJH0wT8/boy10.png",
+    "post_date": "Sep 09,2025",
+    "reading_time": "6 min read",
+    "title": "Diet and Lifestyle Your Ultimate Guide to Naturally Lowering Blood Pressure",
+    "hashtags": [
+        "#Healthyliving",
+        "#BloodPressureControl"
+    ]
+  }
+]
