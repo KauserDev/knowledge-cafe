@@ -76,5 +76,5 @@ yarn dev
 
 Name:Kauser Hossen
 Username:kauserdev
-GitHub:
-LinkedIn:
+GitHub:https://github.com/KauserDev
+LinkedIn:https://www.linkedin.com/in/kauserdev/
